@@ -29,7 +29,7 @@ Projet personnel de conception complète d'une installation électrique basse te
 
 ## 📊 1. Bilan de puissance
 
-![Bilan de puissance](images/bilan-de-puissance.png)
+![Bilan de puissance](Images/bilan-de-puissance.png)
 
 Pour chaque circuit : nombre d'appareils, puissance unitaire, puissance installée, coefficient d'utilisation **Ku**, puissance d'utilisation et coefficient de simultanéité **Ks** par circuit.
 
@@ -49,7 +49,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue correspon
 
 ## 🔌 2. Schéma unifilaire
 
-![Schéma unifilaire](images/schema-unifilaire.png)
+![Schéma unifilaire]Images/schema-unifilaire.png)
 
 - Arrivée depuis le réseau STEG par câble **2 × 6 mm²**, protégée par un disjoncteur **32 A 2P**
 - Trois interrupteurs différentiels **40 A / 30 mA** :
@@ -65,7 +65,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue correspon
 
 ## 💡 3. Plan d'éclairage
 
-![Plan d'éclairage](images/plan-eclairage.png)
+![Plan d'éclairage](Images/plan-eclairage.png)
 
 - Spots LED, appliques murales, luminaires multilampes, tubes LED et lustre
 - Commandes : interrupteurs simples, doubles, va-et-vient, boutons-poussoirs (télérupteur) et détecteur de présence, à **120 cm** du sol
@@ -76,7 +76,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue correspon
 
 ## 🔋 4. Plan des prises de courant et courants faibles
 
-![Plan des prises](images/plan-prises.png)
+![Plan des prises](Images/plan-prises.png)
 
 - Prises 2P+T à **45 cm** du sol
 - Circuits de prises C1P, C2P et C3P
