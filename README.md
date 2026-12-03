@@ -68,7 +68,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue correspon
 ![Plan d'éclairage](Images/plan-eclairage.png)
 
 - Spots LED, appliques murales, luminaires multilampes, tubes LED et lustre
-- Commandes : interrupteurs simples, doubles, va-et-vient, boutons-poussoirs (télérupteur) et détecteur de présence, à **120 cm** du sol
+- Commandes : interrupteurs simples, doubles, va-et-vient et boutons-poussoirs (télérupteur), à **120 cm** du sol
 - Repérage des circuits C1E à C5E et C-T vers le tableau général
 - Nombre de conducteurs de 1,5 mm² indiqué sur chaque liaison
 
