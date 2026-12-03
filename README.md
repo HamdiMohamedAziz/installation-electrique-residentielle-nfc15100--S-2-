@@ -99,14 +99,4 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue correspon
 - **AutoCAD** — plans d'implantation et schéma unifilaire
 - **Excel** — bilan de puissance
 
-## 📂 Structure du dépôt
-
-```
-.
-├── README.md
-└── images/
-    ├── bilan-de-puissance.png
-    ├── schema-unifilaire.png
-    ├── plan-eclairage.png
-    └── plan-prises.png
 ```
